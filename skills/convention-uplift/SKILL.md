@@ -1,6 +1,7 @@
 ---
 name: convention-uplift
 description: "Propose a cross-workload convention as an ADR PR against vps-playground/platform-conventions. Scans the current session for promotable cross-cutting decisions, dedupes against the live index, drafts an ADR in a git worktree, and opens a PR. User-invoked only — never auto-trigger."
+disable-model-invocation: true
 argument-hint: "[optional hint of what to uplift]"
 allowed-tools:
   - Read
@@ -101,7 +102,7 @@ Resolution order:
 4. Else, with explicit user confirmation, clone:
    `gh repo clone vps-playground/platform-conventions $HOME/Projects/private/vps-playground/platform-conventions`.
 
-Confirm the resolved path with the user before any write.
+State the resolved path, then continue.
 
 Also capture, for the PR body, the *originating* workload context:
 - Originating repo: `git config --get remote.origin.url` of the session's cwd
