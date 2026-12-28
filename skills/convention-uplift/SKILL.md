@@ -32,7 +32,7 @@ cleanly — do not invent one.
 <repo_config>
 Conventions repo:
 - Slug: `vps-playground/platform-conventions`
-- Default local clone path: `$HOME/Projects/private/platform-conventions`
+- Default local clone path: `$HOME/Projects/private/vps-playground/platform-conventions`
 - Raw index URL: `https://raw.githubusercontent.com/vps-playground/platform-conventions/main/CONVENTIONS.md`
 - ADR template (in repo): `adr/ADR-template.md`
 - ADRs live under: `adr/NNNN-short-title.md`
@@ -95,11 +95,11 @@ Then pre-fill from the session and ask only for gaps:
 Resolution order:
 1. If the current working directory IS the conventions repo (check
    `git config --get remote.origin.url`), use it.
-2. Else if `$HOME/Projects/private/platform-conventions` exists and points to
+2. Else if `$HOME/Projects/private/vps-playground/platform-conventions` exists and points to
    the right remote, use it.
 3. Else search: `find $HOME/Projects -maxdepth 4 -type d -name platform-conventions 2>/dev/null`.
 4. Else, with explicit user confirmation, clone:
-   `gh repo clone vps-playground/platform-conventions $HOME/Projects/private/platform-conventions`.
+   `gh repo clone vps-playground/platform-conventions $HOME/Projects/private/vps-playground/platform-conventions`.
 
 Confirm the resolved path with the user before any write.
 
